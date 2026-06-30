@@ -1,0 +1,22 @@
+MÉTRICAS DO MODELO RESNET-18 COM TRANSFER LEARNING
+============================================================
+
+Accuracy: 0.8038
+Precision Macro: 0.7993
+Recall Macro: 0.7990
+F1-score Macro: 0.7991
+
+Precision Classe Defeituosa: 0.7703
+Recall Classe Defeituosa: 0.7668
+F1-score Classe Defeituosa: 0.7685
+
+RELATÓRIO COMPLETO
+============================================================
+              precision    recall  f1-score   support
+
+   Funcional       0.83      0.83      0.83       302
+  Defeituosa       0.77      0.77      0.77       223
+
+    accuracy                           0.80       525
+   macro avg       0.80      0.80      0.80       525
+weighted avg       0.80      0.80      0.80       525
